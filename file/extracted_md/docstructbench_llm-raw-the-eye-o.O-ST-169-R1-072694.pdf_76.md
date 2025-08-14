@@ -1,0 +1,7 @@
+# Result Parameter Details
+
+# Peripheral Control Status
+
+The SMPC outputs the peripheral control status to the status register (SR)when the SMPCcontrol mode isused.The status register (SR) isaregister that can be read without regard for the INTBACK command.However,when the register is read when the INTBACK command is not in use,all bits except the RESB bit will be undefined.
+
+<table><tr><td rowspan="2">bit7 SR</td><td colspan="8">bito</td></tr><tr><td>1</td><td>PDL</td><td>NPE RESB</td><td></td><td></td><td>P2MD1P2MD0P1MD1P1MD0</td><td></td><td></td></tr><tr><td>P1MD:Port1Mode P2MD:Port2Mode</td><td colspan="7">00:15-byte mode (Returnsperipheral dataup toa maximumof 15bytes.) 01:255-bytemode(Returnsperipheral dataup toamaximum of 255bytes.) 10:Unused 11: 0-byte mode (Port is not accessed.)</td></tr><tr><td></td><td colspan="7">00:15-bytemode (Returnsperipheral datauptoamaximumof 15bytes.) 01:255-bytemode(Returnsperipheraldatauptoamaximumof 255bytes.) 10:Unused 11:0-byte mode (Port is not accessed.) 0:ResetButtonOFF</td></tr><tr><td>RESB:Reset Button Status Bit</td><td colspan="7">1:ResetButtonON Reading without regard for INTBACK command is possible.(Shows statusforeach V-BLANK-IN.) Remaining Peripheral Existence Bit</td></tr><tr><td>NPE: PDL:</td><td colspan="7">0:Noremainingdata 1Remaining data PeripheralDataLocation Bit</td></tr><tr><td></td><td colspan="7">0:2nd orabove peripheral data</td></tr><tr><td>bit7:</td><td colspan="7">1:1st peripheral data Always 1</td></tr></table>

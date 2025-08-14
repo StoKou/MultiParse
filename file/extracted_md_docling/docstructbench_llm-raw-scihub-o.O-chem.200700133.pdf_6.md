@@ -1,0 +1,17 @@
+<!-- image -->
+
+## A EUROPEAN JOURNAL
+
+Figure 5.a) ID chain structure and b) schematic drawing of the ID chain of complex 4,in which the three-conTPBA-2 ligand and two-connected SCN are spokes radiation from The CIO4 and SCN that ligand and two-connected thiocyanate anions are represented by three (light gray) and tWo (dark black) spokes radiation from and the SCN that bridged Cdl atoms by two (dark black ) spokes radiation from open necting point。 point。
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+coordination geometry with NS2 donor set There are two bridge modes of the thiocyanate 5 As Shown i Figure 6a, the Cul and CulA are double bridged by tWO different thiocyanate anions While the Cul and CulB (or CulC) are bridged by only and WVe define them as double-bridging and single-bridging modes with the Cu-Cu distances Of 5.01 and 5.78 A, respectively。 Further more, twelve Cu' atoms are linked together by eighteen thiocyanate anions t0 form 48-membered macrocyclic stacks the axis with distance 14.9980(22) &amp; between two adjacent pipeline as Shown i Figure 6b. Each  48-membered macrocycle is lateral-shared using its double-bridging sides with the circumjacent six macrocycles from different pipelines; which also serve as the border of the central pipe by using their single-bridging sides make closed One。 Thus; the combination of the staggered arrangement of pipelines and the lateral-sharing mode among the different pipes make novel 3D porous framework of complex 5 with large cavities Of 13.1848(16)A The an other feature in complex 5 is the protonation of the TPBA-2 tonated TPBA-2 ligands stack in pairs occupying the cavitiy ring along rings between the adjacent macrocyclic the Same pipeline (Figure Gc), which is stabilized tonated Pyridine (Table Supporting Information ) and 兀兀 interactions between the benzene Planes of the two TPBA-2 ligands with distance Of 3.42 A (Figure 6d and e). The pairs of TPBA-2 liare the cavities hydrogen bonds (Table 52, SupportInformation ). The OcCUPation plate effect during the Self-assembly Of the complex 5. noteworthy that the reactions Of TPBA-3 and NN" N"-tris(Pyrid-4-ylmethyl)-1,3,S-benzenetricarboxamide  with Culr salt the presence NHSCN also studied, respectively; but no such result was obtained probably due the different position Of N atom i the dine The different ture of vides nice example that the reaction method determines the topology and Structure the complexes。 rings strone ring gands ig Pair pyriring:
+
+discussed above complex 1 has large capsule-like cavity with the desorption and sorption properties of complex 1 carried The TGA data of complex 1 Showed that the Ioss of the uncoordinated solvents Occurred from 60 and the desolvated species is stable t0 about The results of powder diffraction (XPRD) analysis (Figure 7) and solid state IC NMR spectral measurements (Figure 8) showed that complex 1 Can selectively desorb and adsorb THE molecules。 The Shows that complex 1 lost its crystallinity (Figure 7c) after Of the layer structure. However, the crystallinity can be recovered upon immersing the desolvated One day and Figure 7d. While i the most cases the reconstruction of the crystallinity occurs with more Or less modification, the com Order to further investigate whether the desolvated had selectivity sorption of THF to reconstruct its crystalX-ray being species Species for
+
+7531

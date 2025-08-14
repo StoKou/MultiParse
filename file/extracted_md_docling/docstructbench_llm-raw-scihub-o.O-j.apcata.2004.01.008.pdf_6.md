@@ -1,0 +1,15 @@
+- hedron 19 (2000) 2345.
+- Ruckenstein Y. Hu, Appl\_ Catal。 154 (1997) 185
+- [21]R Gomez Bokhimi, A Langmuir 12 (1996) 40.
+- [22] M.S. Melgunov; VB. Fenelonov; E.A B 107 (11) (2003)2427
+- [24] $. Utamapanya, KJ Klabunde,J.R. Schlup; Chem. Mater。 3 (1991) 175
+- . Lagadic Volodin, K」 (1997) 468 Koper。
+- [25] HP Diffraction Procedures; Wiley; New York。 1962 Klug X-ray
+- 184 (1999)298
+- Pietotti J Rouquerol。 T. Siemienieska; Pure Appl Chem。 57 (1985)603\_
+- [28] C Vazquez-Vazquez。 MC Blanco; M.A Lopez-Quintela, RD Mater。 Chem
+- VS Darshane。 Thermochim\_ Acta 264 (1995)219.
+- [30] MK
+- Ceram. Soc. 81 (12) (1998)3157-3168.
+- [32] M.A Gulgu, 0.0. Popoola。 (1994)531
+- (2002) 147.

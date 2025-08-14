@@ -1,0 +1,4 @@
+
+ $\varDelta$ O
+
+O $\bullet$ 

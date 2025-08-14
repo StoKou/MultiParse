@@ -1,0 +1,7 @@
+# 知识挑战
+
+根据圆柱和圆锥的相关公式填写表格。
+
+<table><tr><td colspan="2"></td><td colspan="4">圆柱</td><td rowspan="2">圆锥 体积</td></tr><tr><td>底面半径 （cm）</td><td>高 （cm）（cm²）</td><td>底面积</td><td>侧面积 （cm²）</td><td>表面积 （cm²）</td><td>体积 （cm）</td></tr><tr><td>3</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td>2</td><td></td><td></td><td></td><td></td><td></td></tr></table>
+
+一张长方形纸长12厘米，宽9厘米，围成一个圆柱，怎样围能使围成的圆柱体积最大？（ $\pi$ 取3）

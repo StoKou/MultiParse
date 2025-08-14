@@ -1,0 +1,1 @@
+O It has.... A It's has a short tail. Look at the giraffe!

@@ -1,0 +1,17 @@
+## ORIGINAL PAPER
+
+A. Piccolo 卫 Conte R Spaccini M. Chiarella
+
+Received: 23 July 2002 Accepted: 20 January 2003 Published online: 27 February 2003 Springer- 2003 Verlag
+
+Abstract Changes in molecular size distributions of four different humic materials were evaluated through high performance size-exclusion chromatography (HPSEC); before and after treating humic solutions with naturally malonic, succinic   and glutaric) acids. Chromatograms of dissolved humic subabsorbance as well as Was lowered from to 3.5 by addition of dicarboxylic molecular size is explained by the disruption of unstable humic superstructures ito associations stabilized by the formation and molecular hydrogen bonds among humic molecules。 The extent humic Size variation the Order: oxalic&lt;malonic&lt;succinic&lt;glutaric acid. Dicarboxylic acids with an increasing number Of C atoms and pKas; had progressively   larger degrees Of protonation Which creasingly reduced the electrostatic repulsion from humic molecules The less dissociated dicarboxylic acids abled closer contact with the hydrophobic domains of weakly bound humic superstructures and produced more extensive conformational rearrangements. Recognition of process   controlling the conformational Structure of humic molecules by organic acids exuded i the soil solution by either plant roots OI soil microbes may be interactions Peak
+
+Keywords Humic substances Supramolecular associations Dicarboxylic acids Self-assembling conformations Molecular sizes
+
+A Piccolo P Conte R. Spaccini M. Chiarella Dipartimento di Scienze del Suolo della Pianta Via Universita I00, 80055 Portici, Italy e-mail: alpiccol@unina.it Fax: +39-81-2539186
+
+## Introduction
+
+Research findings have shown that different carboxylic acids are exuded by plant roots into the soil solution (Vaughan and Malcolm 1985; 1991; Bar-Yosef 1991; Ohwaki and Hirata 1992; Tyler and Strom 1995). I has been hypothesized that the amphiphilic properties of these   organic acids Iay modify the Size of humic root activity (Nardi et 1996; Pinton et al。2001). Enhanced growth of both plant roots and shoots has been repeatedly accounted for by certain molecular properties of humic substances which, by interacting with root cells, would increase their metabolism (Vaughan and Linehan 1976; Vaughan and Malcolm 1985; Nardi et 1996; Varanini and Pinton 2001). While the overall mechanism by Which humic substances interact With the Plant physiological system is still unclear; results showed that small molecular-size humic components, separated from humus by root-exuded organic acids, Can be absorbed through membrane carrier systems and affect plant growth by hormone-like activity (Smidova 1960; 1992; Nardi et al。1994, 1996).
+
+Humic substances have as supramolecular associations rather than macromolecular polymers (Conte and Piccolo 1999; Piccolo et al. 2001a, 20016; 2002) This model implies that small and heterogeneous humic molecules self-assemble conformations weak forces such dispersive   interactions (Van der Waals, 兀-兀, and CH-兀 bonds) and hydrogen bonds. These weakly bound conformations have only apparent large molecular dimensions which Can be reversibly disrupted into  smaller molecular associations by treating humic acetic acid. Treatment of a humic acid (HA ) solution with acetic acid before preparative size-exclusion chromatography was found to produce a substantial reduction of the chemical heterogeneity of size separates (Piccolo et 2002). Separation of small humic components by dialysis

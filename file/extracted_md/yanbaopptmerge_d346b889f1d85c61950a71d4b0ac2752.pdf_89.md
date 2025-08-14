@@ -1,0 +1,21 @@
+Atequilibrium,thequantitysuppliedandthequantitydemandedareequal.Thus,every employerwho wants to hirea nurseatthisequilibrium wagecanfindawiling worker,andevery nursewhowants toworkatthisequilibriumsalary can finda job.InFigure 4.2,the supplycurve(S)anddemand curve (D) intersect at the equilibriumpoint (E).The equilibriumquantityofnurses inthe Minneapolis-St.Paul-Bloomingtonarea is34,0oo,andtheequilibriumsalaryis $\$ 70,000$ peryear.This example simplifies thenursing marketby focusing onthe“average”nurse.Inreality,of course, themarketfor nurses isactuallymadeupof many smaller markets,like markets fornurses with varying degrees of experienceand credentials.Many marketscontaincloselyrelated products that difer inquality; for instance,evena simple productlikegasolinecomesinregular,premium,andsuper-premium,eachwithadiferent price.Eveninsuch cases,discussngtheaveragepriceofgasoline,liketheaveragesalaryfornurses,canstillbeusefulbecauseitreflects what is happening in most of the submarkets.
+
+When the price of laboris not attheequilibrium,economic incentives tend to movesalaries toward the equilibrium. For example,if salaries for nurses in Minneapolis-St.Paul-Bloomington were above the equilibriumat $\$ 75,000$ per year,then 38,opeople want toworkasnurses,but employerswantto hireonly 33,o nurses.Atthataboveequilibriumsalary,excesssupplyorasurplusresults.Inasituationofexcesssupplyinthelabormarket,withmany applicants for every jobopening,employers willhaveanincentive toofferlower wages thanthey otherwise would have.Nurses’salary will move down toward equilibrium.
+
+In contrast,if the salary is below the equilibriumat,say, $\$ 60,000$ per year,then a situation of excess demand or a shortagearises.Inthiscase,employers encouragedbytherelativelylower wage wanttohire40,ooo nurses,butonly 27,000individuals wanttoworkasnursesatthatsalaryinMinneapolis-St.Paul-Bloomington.Inresponsetothe shortage,some employers willofferhigherpaytoatractthenurses.Otheremployers willhave tomatch the higher payto kep theirown employees.The highersalarieswillencourage more nurses to train orwork in Minneapolis-St. Paul-Bloomington.Again,price and quantity in the labor market will move toward equilibrium.
+
+# Shifts in Labor Demand
+
+The demand curve for laborshows thequantityof labor employers wish to hireatany given salary orwage rate, under theceteris paribus assumption.Achange in the wageorsalary willresultinachange in the quantity demanded of labor.If thewagerate increases,employers will wanttohire feweremployees.Thequantityof labordemanded willdecrease,and therewillbeamovementupward along the demandcurve.If the wagesandsalaries decrease, employersare morelikely tohireagreaternumberofworkers.Thequantityoflabordemandedwillincrease,resulting ina downward movement along the demand curve.
+
+Shifts inthe demand curve forlaboroccur for many reasons.Onekey reason is thatthe demand forlabor is based onthe demand forthegood or service thatis being produced.For example,the more new automobiles consumers demand,thegreater the numberof workers automakers willneedtohire.Therefore thedemand forlaboris calleda “derived demand.”Here are some examples of derived demand for labor:
+
+·The demand for chefs is dependent on the demand for restaurant meals.   
+·The demand for pharmacists is dependent on the demand for prescription drugs.   
+·The demand for attorneys is dependent on the demand for legal services.
+
+Asthedemandforthegoodsandservicesincreases,thedemandforlaborwillincrease,orshifttotheright,tomeel employers'productionrequirements.Asthedemandfor thegoodsandservicesdecreases,thedemandforlaborwill decrease,orshifttothe left.Table 4.2 shows that inaddition tothederiveddemandforlabor,demandcan alsc increase or decrease (shift) in response to several factors.
+
+Table 4.2 Factors That Can Shift Demand   
+
+<table><tr><td colspan="2">Factors Results</td></tr><tr><td>Demandfor Output</td><td>When the demand for the good produced (output) increases,both the output price and profitability increase.Asaresult,producers demand more labor to ramp up production.</td></tr></table>

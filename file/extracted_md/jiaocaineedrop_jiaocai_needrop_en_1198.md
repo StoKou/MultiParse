@@ -1,0 +1,31 @@
+${ \begin{array} { r l } & { { \frac { 3 } { 8 } } \| B \| \alpha _ { 1 } \| \pm \alpha _ { 2 } \| = { \frac { 3 } { 3 } } \langle 1 \pm { \frac { 2 } { 3 } } \rangle \alpha _ { 1 } \alpha _ { 2 } \| = { \frac { 4 k ^ { 2 } - 1 2 } { 3 } } } \\ & { \{ \frac { 3 } { 8 } } \| B \| \pm \| \beta _ { 2 } ^ { 2 } \| = { \sqrt [ { 4 ] { \frac { 2 } { 3 } } \pm { \frac { 1 } { 8 } } \frac { 2 } { 9 } } } = { \sqrt [ { 4 ] { \frac { 2 } { 1 } } \pm { \frac { 2 } { 8 } } } } \| \alpha _ { 1 } - 1 \| _ { 1 } = { \sqrt [ { 4 ] { \frac { 2 } { 1 } } \pm { \frac { 2 } { 8 } } } } = { \sqrt [ { 4 ] { \frac { 2 } { 1 2 } } \pm { \frac { 2 } { 8 } } } } = { \sqrt [ { 4 ] { \frac { 2 } { 1 } } \pm { \frac { 2 } { 8 } } } } \| \alpha _ { 2 } - 1 \| _ { 1 } = } \\ & { { \frac { 4 k ^ { 2 } } { 8 } } \| B \| = ( { \frac { 4 k + 1 } { 1 2 } } ) \| { \frac { 2 } { 1 2 } } \| \alpha _ { 1 } \alpha _ { 2 } \| = { \frac { 4 k } { 1 } } \| = ( { \frac { 4 k } { 1 2 } } ) \| { \frac { 4 k ^ { 2 } - 1 2 k } { 8 } } = { \frac { 1 } { 8 } } \| \beta _ { 1 } \| = { \frac { 4 k ^ { 2 } } { 1 2 } } \| = { \frac { 4 k ^ { 2 } } { 1 2 } } \| = ( { \frac { 4 k } { 1 2 } } ) { \frac { 4 k ^ { 2 } } { 1 8 } } = { \frac { 4 k ^ { 2 } } { 1 2 } } \| = ( { \frac { 4 k } { 1 2 } } ) { \frac { 4 k ^ { 2 } } { 1 2 } } } \\ & { { \frac { k ^ { 2 } } { 8 } } = { \frac { 9 } { 3 } } ( 1 + { \frac { 4 k ^ { 2 } } { 1 2 } } ) \| = { \frac { 4 k } { 1 8 } } + { \frac { 4 k ^ { 2 } } { 1 8 } } \| } \end{array} $ 2=(1+  
+当 $k ^ { 2 } = 0$ 时,取最大值为 $^ { 3 , }$ 所以 $\vert A H _ { 2 } \vert = \vert \overline { { A _ { 2 } B } } \vert$ 的取值范围 $\left( { \frac { 9 } { 4 } } , 3 \right]$   
+又当 $k$ 不存在，即 $A B \perp x$ 轴时， $| A F _ { 2 } | \cdot | F _ { 2 } B |$ 取值为 ${ \frac { 9 } { 4 } } .$   
+所以 $\vert - \Delta \vert - \vert - 1 \vert \cdot \vert - \vert - 3 \vert -$ 的取值范围 $[ \frac { 9 } { 4 } , 3 ]$   
+=1 （法 $\begin{array} { r l } & { \quad | 2 | \hat { x } _ { 1 } ^ { ( 2 ) } | ^ { \infty } | \hat { x } _ { 2 } ^ { ( 2 ) } \hat { x } _ { 2 } ^ { ( 3 ) } | = \lambda \hat { y } _ { 2 } ^ { ( 2 ) } \hat { x } _ { 2 } ^ { ( 3 ) } \hat { x } _ { 2 } ^ { ( 3 ) } - \hat { y } _ { 2 } ^ { ( 2 ) } \hat { x } _ { 2 } ^ { ( 3 ) } \hat { y } _ { 2 } ^ { ( 3 ) } = - ( ( x _ { 1 } - \lambda ) ( \frac { \lambda } { \lambda } ) ^ { 2 } ( \frac { \lambda } { \lambda } ) ^ { 2 } - \hat { y } _ { 2 } ^ { ( 3 ) } \hat { x } _ { 2 } ^ { ( 4 ) }  } \\ & { \quad  ( \bar { x } _ { 1 } ^ { ( 4 ) } - \frac { \lambda } { \lambda } ) ( ( \bar { x } _ { 2 } ^ { ( 5 ) } - \frac { \lambda } { \lambda } ) ^ { 2 } - \hat { x } _ { 2 } ^ { ( 2 ) } ( \bar { x } _ { 1 } - \frac { 1 } { \lambda } ) ( \bar { x } _ { 2 } ^ { ( 5 ) } - \frac { 1 } { \lambda } ) ) = - ( ( x _ { 1 } + \frac { \lambda } { \lambda } ) ^ { 2 } ) [ \bar { x } _ { 1 } \bar { x } _ { 2 } ^ { ( 2 ) } - ( ( \bar { x } _ { 1 } - \bar { x } _ { 2 } ^ { ( 5 ) } ) + \frac { 1 } { \lambda } ] ] = \cdots ( \frac { \lambda } { \lambda } ) ^ { 2 } \hat { x } _ { 1 } ^ { ( 4 ) } \hat { x } _ { 2 } ^ { ( 3 ) } = } \\ &  \quad - \frac { 1 } { \lambda } \hat { y } _ { 2 } ^ { ( 2 ) } \quad \quad  \frac { 8 \hat { y } _ { 1 } ^ { ( 4 ) } } { \lambda } [ 2 ( \hat { x } _ { 1 } - \bar { y } _ { 2 } ^ { ( 3 ) } - \frac { 9 } { \lambda } ) \frac { \hat { y } _ { 1 } } { \lambda + \lambda \hat { y } _ { 2 } ^ { ( 2 ) } } = \frac { 9 } { 4 } ( \frac { \hat { y } _ { 1 } } { \lambda } \frac { \hat { y } _ { 1 } } \end{array}$ +κ²)  
+(4k²  
+3+  
+当 $k ^ { 2 } = 0$ 时,取最大值为 $^ { 3 , }$ 所以 $| A F _ { 2 } | \cdot | F _ { 2 } B |$ 的取值范围 $( \frac { 9 } { 4 } , 3 )$   
+又当 $k$ 不存在，即 $A B \bot x$ 轴时， $| A F _ { 2 } | \cdot | F _ { 2 } B |$ 取值为 $\frac { 9 } { 4 }$   
+所以 $| A \mathcal { F } _ { 2 } | \div | \mathcal { F } _ { 2 } | \mathcal { B } |$ 的取值范围 $\left[ { \frac { 9 } { 4 } } , 3 \right]$
+
+例26.(2022·全国·南京外国语学校模拟预测)已知抛物线 $C$ $x ^ { 2 } = 4 y$ ， $F$ 为其焦点，过 $F$ 的直线 $l$ 与 $C$ 交于不同的两点 $A , B$ ·
+
+(1)若直线 $l$ 斜率为3，求 $\vert A B \vert$ (2)如图， $C$ 在点 $A$ 处的切线与在点 $B$ 处的切线交于点 $P$ ，连接 $P F$ ，证明： $| P F | ^ { 2 } = | A F | \cdot | B F |$
+
+【解析】 $( 1 )$ 由抛物线 $C : x ^ { 2 } = 4 y ,$ 得 $F ( 0 , 1 )$   
+若直线 $l$ 的斜率为 ${ 3 , }$ 则直线 $l$ 的方程为 $y = 3 x + 1$   
+设 $A ( \cos ( 2 \pi ) , B ( \cos 2 \pi ) ,$   
+由 $\displaystyle { \left\{ \begin{array} { l l } { y = 3 x + 1 } \\ { x ^ { 2 } = 4 y } \end{array} \right. }$ 消去 $y$ 得 $x ^ { 2 } - 1 2 x - 4 = 0 ,$ 所以 $\Delta > 0 , x _ { 1 } + x _ { 2 } = 1 2 ,$   
+所以 $\angle A B = \vert 2 A B ^ { \prime } \vert + \vert \vert B ^ { \prime } B \vert = a y _ { 1 } + z _ { 1 } - y _ { 2 } + z _ { 2 } = 1 = 3 ( a y _ { 1 } + x _ { 2 } ) + z _ { 1 } = 4 0 ^ { \circ }$   
+(2)证明：由题可知，直线 $\hat { l }$ 的斜率存在，设直线 $l$ 的方程为 $y = 7 0 x - 1 = 1 , x ( x _ { 2 } , y _ { 1 } ) ,$   
+$B ( x _ { 2 } , y _ { 2 } )$ ，  
+抛物线方程为 $x ^ { 2 } = 4 y ,$ 即 $y = { \frac { x ^ { 2 } } { 4 } } , y ^ { \prime } = { \frac { x } { 2 } } ,$   
+所以以 $A = B$ 为切点的切线方程分别为 $x _ { 1 } x = 2 y + 2 y _ { 1 } , x _ { 2 } x = 2 y + 2 y$   
+由 $\{ y = k x + I$ 消去 $y$ $x ^ { 2 } - 4 \times x - 4 = 0 ,$ 所以 $\Delta > 0 , x _ { 1 } + x _ { 2 } = 4 k , x _ { 1 } x _ { 2 } = - 4 .$   
+这两条切线的斜率分别为 $k _ { 1 } = \frac { x _ { 1 } } { 2 } , k _ { 2 } = \frac { x _ { 2 } } { 2 } .$   
+由 $k _ { 1 } k _ { 2 } = \frac { x _ { 1 } x _ { 2 } } { 4 } = \frac { - 4 } { 4 } = - 4 ,$ 故 $P A \bot B P$ $P ( x _ { 0 } , y _ { 0 } ) ,$ 则由 $\left\{ { \begin{array} { l } { x _ { 1 } x = 2 y + 2 y _ { 1 } } \\ { x _ { 2 } x = 2 y + 2 y _ { 2 } } \end{array} } \right.$ 可得 $\mathcal { D } _ { 0 } = \frac { 2 ( y _ { 1 } - y _ { 2 } ) } { w _ { 1 } - w _ { 1 } } = 2 k _ { 1 } , y _ { 0 } = \frac { 1 } { 2 } \mathcal { D } _ { 1 } x _ { 0 } - y _ { 1 } = k x _ { 0 } - y _ { 1 } = - 1 ,$   
+当 $k = 0$ 时，则 $x _ { 0 } = 0 ,$ 可得 $A B \bot P D$   
+当 $k \neq 0$ 时，则 $x _ { 0 } \neq 0 , k _ { A B } = \frac { x _ { 0 } } { 2 } , k _ { P F } = \frac { - 2 } { x _ { 0 } } ,$ 所以 $k _ { A B } \cdot k _ { P F } = \frac { - 2 } { x _ { 0 } } \cdot \frac { x _ { 0 } } { 2 } = - 1 ,$
+
+![](images/5fa1c062fa6423ced58f425db3005f80c6e81e552ea48d25e58c4faee3733214.jpg)

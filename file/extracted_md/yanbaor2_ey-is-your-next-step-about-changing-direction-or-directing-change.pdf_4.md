@@ -1,0 +1,7 @@
+Butare CFOs ready?Do they have the requisite skills,tactical aswellas technical, to serve asa strategic leader in tomorrow's privateequity firm?As theindustry continues tomatureand evolveand contend with the forces of disruption,the CFO will increasinglybe lookedupon toup hisorher gameandbecomea leaderforthe firm.In addition to technical skills,CFOs will also need to display theemotional intelligence requiredtobeeffectivestrategic leaders,for the people on their team as well as the entire organization.That means theywill need to balanceself-awarenesswithself-regulation and empathy as they make the tough decisions necessary to remain competitive with other funds.
+
+Privateequitymanagerscontinue to have high expectations for the yearsahead,continuinga trend we have seen in this survey for thebetterpartofadecade.More than half of the managers surveyed expect to raisea new fund in the coming year,with more than three of four of those who do expecting that fund to be larger than their last.This is the highest proportion we have seen since we began asking the question in2013.
+
+# If youare you planning to raise a fund in 2020, will the fund be equal to,smaller than or larger than your last fund raised?
+
+![](images/b730fd591b380487ac777e7cbcb4fb8305219c2712782058b967a225db869256.jpg)

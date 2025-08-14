@@ -1,0 +1,27 @@
+## 理科拓展专题
+
+![](_page_0_Figure_1.jpeg)
+
+1. 三角恒等变换
+
+$$
+\overline{J} \diamond \stackrel{\text{f} \diamond \stackrel{\text{f} \diamond \stackrel{\text{f} \diamond \text{f}}{2}}{\text{f} + \tan^2 x}; \quad \cos x = \frac{1 - \tan^2 \frac{x}{2}}{1 + \tan^2 \frac{x}{2}}; \quad \tan x = \frac{2 \tan \frac{x}{2}}{1 - \tan^2 \frac{x}{2}};
+$$
+
+$$
+\sin A \cos B = \frac{1}{2} [\sin(A+B) + \sin(A-B)]; \cos A \sin B = \frac{1}{2} [\sin(A+B) - \sin(A-B)];
+$$
+
+$$
+\cos A \cos B = \frac{1}{2} [\cos(A+B) + \cos(A-B)]; \sin A \sin B = \frac{1}{2} [\cos(A-B) - \cos(A+B)];
+$$
+
+(2) 和差化积公式
+
+$$
+\sin A + \sin B = 2\sin\frac{A+B}{2}\cos\frac{A-B}{2}; \quad \sin A - \sin B = 2\cos\frac{A+B}{2}\sin\frac{A-B}{2};
+$$
+
+$$
+\cos A + \cos B = 2\cos \frac{A+B}{2} \cos \frac{A-B}{2}; \quad \cos A - \cos B = -2\sin \frac{A+B}{2} \sin \frac{A-B}{2};
+$$

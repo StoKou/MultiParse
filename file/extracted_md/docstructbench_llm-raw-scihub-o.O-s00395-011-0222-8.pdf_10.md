@@ -1,0 +1,6 @@
+![](images/03b31e1bdeddde4c967b6af6f1bdb56675d2c2ccee7529ce6e8bd97ba6a5715c.jpg)  
+Fig.5Effect of Akt overexpression (AOE) on aging-induced change Insets:representative gel blots depicting expression and phosphoryin insulin receptor $\beta$ (panel $a$ ),PDK1phosphorylation (panel $^ b$ Akt lation of these proteins using specific antibodies. $\mathscr { X }$ -Tubulinwasused phosphorylation(pAkt-to-Aktratio）at Ser473(panelc)and Th08 asthe loading control.Mean $\pm \mathrm { \ S E M }$ ， $n = 5 - 7$ mice per group, (panel $d$ ）， $\mathrm { G S K } 3 \beta$ phosphorylation $( \mathrm { p G S K } 3 \beta$ -to- $\mathbf { G S K } 3 \beta$ ratio,panel $^ { * } p < 0 . 0 5$ versusWT-younggroup, $^ { \# } p < 0 . 0 5$ versus WT-old group $e$ ），andPTENphosphorylation(pPTEN-to-PTENratio，panel $f )$
+
+an index for lysosomal activity[11,33],was determined in young or aged WT and Akt transgenic mice.Our data failed to revealed altered $\beta$ -glucuronidase activityin
+
+response to aging,Akt overactivation,or both.In addition, the levels of the two autophagy-related lysosomal proteins, cathepsinBandLAMP1,were examined [17,22].Neither

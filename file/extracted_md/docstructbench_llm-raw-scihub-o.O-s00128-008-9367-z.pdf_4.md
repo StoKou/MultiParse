@@ -1,0 +1,27 @@
+Table3 Assessmentofhealth risk to intake arsenic and heavy metals fromtea infusion consumption (mg/kg-day） using Hazardous Index method   
+
+<table><tr><td rowspan="2">Elements</td><td rowspan="2">RfD(mg/kg-day)</td><td colspan="3">Hazard quotient (HQ)</td></tr><tr><td>Green tea</td><td>Oolong tea</td><td>Black tea</td></tr><tr><td>As</td><td>3×10-4</td><td>None</td><td>2.1×10-3</td><td>3.0×10-3</td></tr><tr><td>Cr</td><td>3×10-3</td><td>8.5×10-4</td><td>2.1×10-1</td><td>4.5×10-1</td></tr><tr><td>Cd</td><td>1×10-3</td><td>None</td><td>6.3×10-4</td><td>7.7×10-3</td></tr><tr><td>Pb</td><td>1.43×10-3</td><td>4.2×10-4</td><td>3.5×10-2</td><td>2.1×10-1</td></tr><tr><td>Hazard Index (HI=∑HQ)</td><td></td><td>1.3×10-3</td><td>2.4×10-1</td><td>6.7×10-1</td></tr></table>
+
+Table4 Comparison on arsenicand heavymetalsintea products from other regions $\mathrm { ( \mu \mathrm { g / g } ) }$   
+
+<table><tr><td>Tea type</td><td>Country</td><td>As</td><td>Cr</td><td>Cd</td><td>Pb</td><td>Reference</td></tr><tr><td>Green tea</td><td>Taiwan</td><td>ND</td><td>0.1</td><td>ND</td><td>0.01</td><td>This study</td></tr><tr><td></td><td>China</td><td>0.14</td><td>0.40</td><td>0.24</td><td>1</td><td>Hanet al.2005</td></tr><tr><td></td><td>Japan</td><td></td><td>0.49</td><td>0.04</td><td>二</td><td>Tsushida and Takeo 1977</td></tr><tr><td></td><td>Thailand</td><td>0.09</td><td>1.48</td><td>0.04</td><td>3.93</td><td>Nookabkaew etal.2006</td></tr><tr><td>Oolong tea</td><td>Taiwan</td><td>0.005</td><td>5.2</td><td>0.0050</td><td>0.4</td><td>This study</td></tr><tr><td></td><td>China</td><td>0.20</td><td>0.28</td><td>0.03</td><td>二</td><td>Hanet al.2005</td></tr><tr><td>Black tea</td><td>Taiwan</td><td>0.01</td><td>7.92</td><td>0.07</td><td>2.01</td><td>This study</td></tr><tr><td></td><td>China</td><td>0.69</td><td>0.35</td><td>0.01</td><td>1</td><td>Hanet al.2005</td></tr><tr><td></td><td>India</td><td>1</td><td>1</td><td>0.66</td><td>3.7</td><td>Natesan and Ranganathan1990</td></tr><tr><td></td><td>Turkey</td><td></td><td></td><td>2.3</td><td>17.9</td><td>Narinet al.2004</td></tr><tr><td></td><td>Nigeria</td><td></td><td>1.1</td><td>0.13</td><td>0.50</td><td>Onianwa et al.1999</td></tr></table>
+
+a ND is non detectable
+
+Hazard Index (HI) from the US EPA's IRIS database (US EPA 2004). The sum of all the HQs for each element is referred toastheHazard Index $\mathrm { ( H I ) }$ .Theformulasareas follows:
+
+$$
+\mathrm { H a z a r d ~ Q u o t i e n t } = { \frac { \mathrm { E x p o s u r e ~ D o s e } } { R f D } }
+$$
+
+$$
+{ \mathrm { E x p o s u r e ~ D o s e } } = { \frac { C i \times \mathbf { D } \nu \times \mathbf { E } d } { B w \times A t } }
+$$
+
+$$
+{ \mathrm { H a z a r d ~ I n d e x } } = \sum _ { n = 1 } ^ { n = k } { \mathrm { H a z a r d ~ Q u o t i e n t } }
+$$
+
+$\mathrm { R } f \mathrm { D }$ is the recommendedreference dose; $\mathrm { C } i$ is the average concentration of the elementin the infusion $\mathrm { ( | \boldsymbol { \mathrm { \mu } } g / 1 0 0 ~ m L ) }$ ： $ Ḋ \mathbf Ḋ \nu Ḍ Ḍ$ is the daily volume of tea consumed (e.g., $1 { , } 2 5 0 ~ \mathrm { m L }$ Ed is the average exposure duration (e.g.,50 years); $B w$ is the averageweight (e.g., $7 0 ~ \mathrm { k g }$ ） $A t$ is theaverage lifetime (e.g.，70 years). According to US EPA guidelines for assessing conservative risk,HI can be interpreted as follows: $\mathrm { H I } < 1$ ：no adverse human health effects are expected to occur; $\mathrm { ~ H I ~ } \geq 1$ there is moderate or high risk of adverse human effects occurring.Table 3 shows our assessment of health risk.The analysis found that the HI for dailyintakes of $1 . 2 5 \mathrm { ~ L ~ }$ of green tea, oolong tea,and black tea was $1 . 3 \times 1 0 ^ { - 3 }$ ， $2 . 4 \times 1 0 ^ { - 1 }$ ， $6 . 7 \times 1 0 ^ { - 1 }$ ,respectively, showing the health risk is significantly (ca.1Oo-fold) lower for green tea consumption than for oolong tea or black tea consumption.For all three types of tea,HI was lower than 1, within the bounds of safety.However,for frequent consumption of black tea,HI was close to1.0,suggesting that black tea consumption is likely to have adverse effects. Tosafeguard the health of the general public,black tea should continue to be monitored.Although there may be health risks from tea consumption,this study indicated that teas stillcontain many trace elements,such as Zn,Se,andCo, that are essential for maintaining and improving human health. The zinc and selenium contained in superoxide dismutase (SOD）act as antioxidants,reducing oxidative damage to cellularDNAs,while enhancing the function of the immune system (Rukaguer et al. 20o1). According to Azin et al. (1998), Zn and Se are effective in preventing breast cancer and esophageal cancer.Cobalt is aconstituent ofvitamin $\mathrm { B } _ { 1 2 }$ .Its deficiency causes impairment of the central nervous system,impairment of neurotransmission, and decline the immune function (Vellema et al.1996).
+
+Table4 compares findings of this study to those ofother studies on arsenic and heavy metal content of teas. The concentrationsofAs,Cr,Cd,and Pbweremuch lowerin infusions of green tea produced in Taiwan than in China, Japan,or Thailand (Han etal.2Oo5;Nookabkaew et al. 2006;Tsushida and Takeo 1977). Oolong tea produced in Taiwan and China were compared, since China is the largest producer of oolong tea.This study found that the $\mathrm { C r }$ concentration in infusions of China-produced oolong tea

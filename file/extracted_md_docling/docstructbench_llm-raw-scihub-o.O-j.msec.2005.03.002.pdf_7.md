@@ -1,0 +1,22 @@
+- Biomed。 Yang。
+- CY The shear strength and the effect of coating thickness; Biomed。 Mater。 Res\_ 27 (1993) 1315-1327 \_
+- [5] YC Tsui; C Doyle; Clyne; Plasma sprayed hydroxyapatite coatings on titanium substrates: Part Mechanical properties and residual stress levels, Biomaterials 19 (1998) 2015 2029\_
+- dispersed phase;J. Am Ceram. Soc. 59 (1976) 49-51.
+- composites;J Ceram。 Soc. 65 (1982) 610-614.
+- [8] M。 Ruhle; Evans。 RM Mcmeeking; Charalambides, Microcrack toughening i aluminalzirconia, Acta Metall。 35 (1987) 2701-2710.
+- Phase transformation 669. during
+- toughened bioactive glasslceramic composite by sinter hot isostatic
+- M Yoshda Tuchiya; Kusakari。 Stability of zirconia-toughened bioactive glass/ceramics: in vivo study Mater Sci。 4(1993)3639. using
+- Yeh Sintering of hydroxyapatitelzirconia composite materials,J. Mater。 Sci. 23 (1988)3771-3777 \_
+- Somiya; M。 Yoshimura; Hydroxyapatite  ceramics with tetragonal zirconia particles dispersion prepared by HIP postsintering;
+- phases of composite ceramics obtained by sintering of a mixture Of
+- Jpn。 Ceram。 Soc. 95 (8) (1987) 806 809
+- Hench; Wilson (Eds ), The Use of Alumina and Zirconia i Surgical Implants: An Introduction to Bioceramics; Word Scientific Publishing Co。, Singapore; 1993, PP. 25 40.
+- Oral Maxillofac。 48 (1990)606611 . Lang。
+- R 5 (1994)18-24
+- Barckhaus, M. Atkinson; D.B Jones; Biological evaluation of ionomeric bone Cement by osteoblast cell culture methods; Biomaterials 14(1993)917-924
+- [19] K.A Khor; Cheang; Microstructure and mechanical   properties of GAI-4V composite coatings, Biomaterials 25 (18) (2004) 4009 4017
+- [20] ASTM E-855-90, Standard Test Methods for Bend Testing of Metallic Flat Materials for Sparing Applications Involving Static Loading; American Society for Testing Materials; West Conshohocken; PA 1990
+- Bechtold RC Mater。 Sci 12 (12) (1977)2421 2426.
+- Kim Kriven; Phase transfine grained B-phase;J.
+- [22] N Bambaa; Choab; Niiharac。 Mechanical properties and microstructure for 3 mol% doped zirconialsilicon carbide nanocomposites; Eur Ceram Soc. 23 (2003) 773 780 yttria

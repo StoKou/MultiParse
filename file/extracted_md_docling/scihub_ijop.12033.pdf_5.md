@@ -1,0 +1,28 @@
+with Life (SWL), Depression and Anxiety through integrative self-knowledge, self-control and mindfulness factors
+
+|                                 | Self-esteem 959 CI   | Self-esteem 959 CI   | Self-esteem 959 CI   | SIL 95% CI   | SIL 95% CI   | SIL 95% CI   |     |       |       | Depression 95% CI   | Depression 95% CI   | Depression 95% CI   |
+|---------------------------------|----------------------|----------------------|----------------------|--------------|--------------|--------------|-----|-------|-------|---------------------|---------------------|---------------------|
+| Mediator                        |                      | LOWer                | Upper                |              | Lower        | Upper        |     | Lower | Upper |                     | Lower               | Upper               |
+| Integrative SelfKnowledge (ISK) | .149                 | 一 195                | 109                  |              |              |              | 118 | 074   | 167   | 165                 | 120                 | .215                |
+| Self Control (SC)               | 092                  | 129                  | 059                  |              |              |              | 056 | .022  | 092   |                     |                     |                     |
+| ISK XSC                         |                      |                      |                      | .014         | 035          | 一 003        |     |       |       |                     |                     |                     |
+| NONR                            | 018                  | 005                  | 034                  |              |              |              |     |       |       | 049                 | 032                 | 072                 |
+| OBS                             | .015                 | 030                  | 005                  |              |              |              | 029 | 016   | .048  | -.013               | 030                 |                     |
+| ACTA                            | 038                  | .063                 | 015                  | 068          | 一 109        | 036          | 075 | 050   | 103   |                     |                     |                     |
+| DES                             | 044                  | 067                  | 025                  | 一 028        | 一 .057       | .033         | 032 | 013   | 055   | 024                 | 003                 | 048                 |
+| NONJ                            | 0O9                  | 021                  |                      | .014         |              | 003          |     |       |       | 009                 | 002                 | 023                 |
+| Total                           | 326                  | .385                 | .271                 | 一.147        |              | 085          | 309 | 255   | 366   | .248                | 194                 | 304                 |
+
+similar amplification effect  appeared for OBS te analysis Of Depression。 All significant FFMQ Correlations With Psychological Scales With theoretical expectations, confirming that each dimension mindfulness operationalized adjusted form Of self-functioning when examined alone。 Amplification the   expected amelioralion reflected itricacies these  proposed SelfIn addition, the NONJ factor did displayed negative  correlation With Overall, such findings confirmed the need t0 further examine complexities i mindfulness that have already appeared
+
+Failure of all FFMQ factors to correlate Positivity with Iran. Baer et a1.(2006) similarly reported no positive correlation between OBS and NONJ in one oftheir American samples. A negative NONJ correlation with OBS and its psychologicalscales indicated that this factor in particular may need to be the focus of future Iranial research. Specifically, items in this factor may express problematic ideas Within the Iranian Muslim cultural context. Two NONJ statements say, for perceptions right or wrong (reverse scored) and Or bad'' (reverse scored). Muslim beliefs in, for example, self-control might make i difficult for Iranians to self report the mindfulness Of NONJ by rejecting such claims。 should examine the religious implications of NONJin Iranian Muslims。 good
+
+OI iteraction with Self-Control, displayed the expected mediation effects With all four dependent studies clearly should analyse these two further attempts to understand self-regulation especially   self-insightful might somnetimes make   unique contribulions t0 selfinteraction proved to be significant also implied that any such contributions might be limited。 That Integrative Self-Knowledge   only With Self Control t0 produce significant effects Was also apparent Of Iranian religious and spiritual functioning (Ghorbani, Watson, Rezazadeh, &amp; Cunningham, 2011).
+
+## Limitations and conclusions
+
+by 911 investigation was onself-regulation broadly speaking, and statisticalanalyses consequently controlled for gender and may be an important future research question。
+
+In addition, the student research participants Of this study Iot representative either the Iranian population Process model Of self-regulation should apply culturally, and Confirmation will 3 broader Iange Of cultural contexts。 it presumably will be important t0 establish the Ieasurement ivaliance Of istruments societies and not just genders fndings have established the Ieasurement invariance Of the Integrative Self-Knowledge Scale across Iranian
+
+Integrative Self-Knowledge proved to be an especially noteworthy self-regulatory process. Only this measure,

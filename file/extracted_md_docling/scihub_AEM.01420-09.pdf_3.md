@@ -1,0 +1,33 @@
+|                                                                               |                                                                                                            | hC                       | hC                                                             |
+|-------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|--------------------------|----------------------------------------------------------------|
+| COG functional categorya                                                      |                                                                                                            | Homologue                | Gene product                                                   |
+|                                                                               | Geranylgeranyl Pyrophosphate synthase                                                                      |                          | Geranylgeranyl pyrophosphate gynthase                          |
+| GC: carbohydrate transport and metabolismlsignal                              | glucosyltransferase                                                                                        |                          | Zcaxanthin glucosyl transferase                                |
+| RIE: general function prediction onlylamino acid                              | dehydrogenase and related Iavoproteins                                                                     | CItY                     | Lycopene cyclase                                               |
+| transport and metabolism 0: secondary metabolites biosynthesis, transport and | Phytoene dehydrogenase and related proteins                                                                | CtI                      | Phytoene dehydrogenase                                         |
+|                                                                               | Phytoenelsqualene synthase                                                                                 | CItB                     | Phytoene synthase                                              |
+| Mutalion outside pigment operon                                               |                                                                                                            |                          |                                                                |
+| C: encrgy production and COIVCrsion                                           |                                                                                                            | ESA_04012                | Fri ATP synthase subunit alpha                                 |
+|                                                                               | EoF-type ATP synthase, subunit beta FaFi-type ATP synthase, subunit                                        | ESA 04006 ESA_04007      | Fofi ATP synthase subunit beta                                 |
+|                                                                               | FoFi-type ATP synthase, subunit Cpsilon (mitochondrial delta subunit)                                      | ESA 04005                | Cpsilon                                                        |
+|                                                                               | PyruvatelZ-oxoglutarate dehydrogenase complex; dihydrolipoamide and related enzymes                        | ESA_02622                | SUCA 2-oxoglutarate dehydrogenase El component                 |
+|                                                                               | PyruvatelZ-oxoglutarate dehydrogenase complex; dihydrolipoamide and related enzymes                        | ESA 02621                | Dihydrolipoamide acetyltransferase                             |
+|                                                                               | PyruvatelZ-oxoglutarate dehydrogenase complex, dihydrolipoamide and related Cnzymes                        | ESA 03222                | dihydrolipoamide acetyltransferase                             |
+|                                                                               | Malatellactate dehydrogenases                                                                              | ESA 03622                | Malate dehydrogenase                                           |
+|                                                                               | Succinate dehydrogcnasc/fumarate                                                                           | ESA02624                 | Succinate dehydrogenase                                        |
+| 卫: iorganic ion transport and netabolism                                      | Na antiporter                                                                                              | ESA 03316                | flavoprotein subunit pH-dependent sodiumlproton antiporter     |
+|                                                                               | CAMP-binding proteins; catabolite gene activator, and regulatory subunit of CAMP-dependent protein kinases | ESA_04376                | CAMP regulatory protein                                        |
+|                                                                               | Dnak suppressor protein                                                                                    | ESA03194                 | Dnak transcriptional regulator                                 |
+|                                                                               | Uncharacterized conserved protein                                                                          | ESA_04343 (Ent638_3811)0 | DksA Hypothetical protein (intracellular growth attenuator IgA |
+|                                                                               |                                                                                                            | ESA_03563 (ETA_03450)4   | Hypothetical protein YhbC-like                                 |
+|                                                                               |                                                                                                            | ESA_00549 (AAG53883)4    | Hypothetical protein (sigma factor RpoS, Escherichia coli)     |
+
+Orthologous groups (COG) of protcins。
+
+homolog:
+
+Cold stress experiments were performed by growing AcHE
+
+0.03, 0.01).
+
+To evaluate growth under acidic conditions; wild-type and

@@ -1,0 +1,67 @@
+North Carolina From the beginning, Carolina developed as two separate regions. North Carolina was home to a small and scattered population of farmers. The lack of good harbors hindered growth, and the colony had only 3,000 people by 1700. Eventually, the farmers began growing tobacco for sale. They also used native pine to make and export shipbuilding supplies.
+
+SnCwWahe Activity
+American Republic Since 1877 Web site at tarvol2.glencoe.com and click on Student Web Activities-Chapter 2 for an activty on English settlers in Ameria
+
+South Carolina The proprietors of Carolina were always far more interested in the southern half of their holdings, where they hoped to cultivate sugarcane. In 1670 three ships brought settlers from England to South Carolina. They named their first settlement, Charles Town, after the king.
+
+The first years of the new colony were difficult. Sugarcane, as it turned out, did not grow well. The first product exported in large quantity was deerskin, popular for English leather. The colony also began to capture and enslave Native Americans, who were shipped to plantations in the Caribbean.
+
+The Georgia Experiment In the 1720s, General James Oglethorpe, a wealthy member of Parliament, began investigating English prisons. He was appalled to find so many debtors- -people who could not pay their debts -behind bars. Oglethorpe
+
+## 
+
+## 
+
+## Thinkin
+
+## . for Understanding Check
+
+5. Analyzing Why did England regrd the Dutch and Spanish presence in North America as a threat, and how did
+.rMnRerecana Categorizing
+similar to the one below to list the reasons that the listed colonies were founded.
+
+1. Define: pacifism, debtor.
+2. Identify: English Civil War, William s Smiansnoscheoe
+Summarize how the Quakers came to have a colon of ther wn.
+
+## Reviewing Themes
+
+4. Global Connections Afer Charles ll became king, why did the English government openly work to promote colonization in North America?
+
+| Colony | Reasons Founded |
+| --- | --- |
+| New York |
+| New Jersey |
+| Pennsylvania |  |
+
+ched incCgpgeiom
+$$
+\begin{array} {l} {\mathrm{c o l o n y ~ s o u t h ~ o f ~ S o u t h}} \\ {\mathrm{d ~ s t a r t ~ o v e r .}} \\ \end{array}
+$$
+tarolina where the poor cou
+
+The English government saw several advantages to a new southern colony. It would help England's poor and provide a strategic buffer to keep Spain from expanding north. King George granted Oglethorpe and his friends permission to settle between the Savannah and Altamaha Rivers. The new colony was named Georgia, in honor of the king, and the first settlers arrived in 1733.
+
+Oglethorpe and his fellow trustees banned slavery, rum, and brandy in Georgia, and they limited the size of land grants. Still, the colony attracted settlers from all over Europe, including Scotch-lrish, Welsh, Germans, Swiss, and Italians. Increasingly the settlers objected to the colony's strict rules. In the 1740s, the trustees lifted the restrictions on brandy, rum, and slavery, and in 1750, they granted the settlers their own elected assembly. The next year, the trustees gave control back to the king, and Georgia became a royal colony.
+
+By 1775 roughly 2.5 million people lived in England's American colonies. Despite the stumbling start in Jamestown, the English had succeeded in building a large and prosperous society on the east coast of North America.
+
+England's success, however, would prove its undoing. By permitting new patterns of land ownership and new types of worship and government in its colonies, the English government had planted the seeds of rebellion.
+
+## Reading Check
+
+umarizingIn whatways was
+
+Englan emissve wi American colonies
+
+stud aeararai nervisain,go o TM tarvol2.glencoe.com and click on Study Central
+
+## Aalzing Visuals
+
+7. Analyzing Charts Study the chart on page 54 on Spanish, Engish, and
+French colonization. In political organization, what was a trait of the English colonies that the French and Spanish colonies did not share?
+
+## riting About Histor
+
+8. Persuasive Writing lmagine you have been hired by the proprietors of New Jersey to persuade settlers to come to their colony. Write an editorial for a newspaper in England to convince popletosetle in New lesey.

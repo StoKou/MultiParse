@@ -1,0 +1,21 @@
+Migration of rhodamine B marker on three separate TLC plates. Distances were measured to the center of the Zone
+
+<!-- image -->
+
+run buffer. Before placing these spotted, solvent saturated plates intothe instrument,excess solvent was removed by patting witha Kimwipe. These were quickly placed into the instrument, external pressure applied, then solvent TLC Enabling solvent to contact the layer before applying external pressure induced capillary action through the channel of air (due to spacer thickness), diffusing the sample spot. Applying pressure first removes this channelof air by compressing the sealant。 layer;
+
+These results show that rhodamine B (spotted at the center voltage This was a significant problem with earlier experiments; marker solutes would migrate at an angle (i the direction drop.
+
+On three separate TLC plates。 Por these experiments the migration rate Of rhodamine B Was determined to be 0.29 cmlmin (R? =0.9996, were taken by performing PPEC for specified time, lowerthe press enough to mark solute migration, reapply pressure then Pressure caused extensive broadening from solvent perturbations. Subsequent experiments were checked for solute migration less often Or only at the end of experimentation, significantly reducing zone dispersion。 they ing Voltage。 ing
+
+Picture showing the 8.5 cm migration of Rhodamine Bin 30 min. Notice digitally enhanced by intensifying the pink solute color to deeper red (for visualization purposes) without compromising the zone Or diffusion char acteristics。 shape
+
+<!-- image -->
+
+an 8.5 cm migration in 30 min where the solute zone stays in the centerofthe 2.5 cm wide plate with zone dispersion (zone length This assures that EOFis only in the direction between positive and negative source electrodes, and there are no localized gradients yielded well over 10.000 This Was not a jjection and the spot width prior to PPEC affecting the measure of zone dispersion, therefore over-estimating the actual band broadening: Also; the final zone width Was estiunder-estimating the actual band refocusing mechanism as the zone migrated past each reader electrode, helping keep the compact zone shape, but the tion rate (Fig. 9) would not have been so reproducible . Factoring zOne is still measuring over ~8000 theoretical plates. This was IOt typical for efficiencies seen in PPEC experiments, normally producing about half that number of theoretical plates. Better understanding Of the many experimental parameters will plates。 point migrahope-
+
+## 4. Conclusions
+
+The addition of high-pressure to PEC instrumentation (now referred tO as PPEC) has improved the efficacy Of this technique by producing homogenous fow profiles that are Iear theoretical predictions. Linear voltage profiles have finally been achieved, well as reduced plate equilibration times. These electroosmotic forces On the reduced solvent volume this technique. This can be easily implemented with an efficient heat sink to combat Joule heating. Scaling the TLC plate width should not be problematic plate showed almostidentical voltage profiles tWO columns Of reader electrodes on the REG [31]. acting using
+
+A new method for itroducing TLC plates onto the apparatus has also been described. This eliminates the need to seal a Plate t0 the REG before experimentation, and is essential for sample application and ease Of use. This method allows sealant to be attached to the glass sides ofa TLC plate, while cured on a removable sheet of Teflon. The plate is then removed from the PTFEand can be inserted into the apparatus anytime afterwards A 0.25 mm gap between the chromatographic surface and PTFE sheet (when curing) allows compression of the sealant, trapping applied.A plate can now be pre-equilibrated before use (soaking in run buffer) reducing the current tO drive apparatus for PPEC. Unfortunately the Plates used do not contain fuorescent indicator, and routine chromatographic analysis could not be detected。 age and band broadening is primarily in the same direction resulting in up to ~8000 theoretical plates。 day required droP;

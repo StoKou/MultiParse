@@ -1,0 +1,8 @@
+![](images/65392f5e96dccdb7add172b8e004cea824461135679699f825da89c77aff782b.jpg)  
+Fig.3.Thirty bolus profiles in a three-dimensional presentation
+
+![](images/f5efe32618498de3d4e98e327a933669cd89c4682dbdf8cf97ffb6c60f2ac73d.jpg)  
+Fig.2a-e.Bolus profiles from rat ureter during low diuresis.Two seconds of recording timewere evaluated reading every other frame. From the total of 30 profiles (Fig.3),a selection of7is shown in the figure.Digitized grey levels(y-axis)are plotted against points or pixels in the ureter $\mathbf { \sigma } _ { \mathbf { X } }$ -axis) beginningwith the proximal ureter at $\mathbf { x } = 0$ The high luminance readings all along the ureter ina and e indicate the absence of dye beforeand aftera bolus transit.Notice the collection of low grey levelsmoving from the left (b) to the right part of the curve (d)representing an urine bolus travelling from the proximal to the distal ureter.(Magnification $1 6 \times$ ， $1 \ \mathrm { m m } = 1 8$ points or pixels)
+
+![](images/1b1aada22eb9d63c3aae09eaf8e881dc37693d28ea27a9d4a0b923cd167fad9b.jpg)  
+Fig.4.Time-distance diagram of bolus profiles.X-axis: time in seconds (30 frames $= 2$ sec);y-axis:length along ureter in pixels,beginning in the upper ureter (O) down to the lower third (18O).The black shaded curve shows the position and length of the bolus at any given point of time.The upper slope indicates the velocity of the trailing end of the bolus (determined by the contraction ring); the lower slope indicates the velocity of the leading end of the bolus.In this example both velocities are almost identical

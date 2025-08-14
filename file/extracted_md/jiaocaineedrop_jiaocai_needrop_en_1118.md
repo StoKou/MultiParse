@@ -1,0 +1,3 @@
+# Words and Expressions
+
+<table><tr><td>tower 8.0</td><td>[taue(r）]</td><td>n.塔 VA.Or</td></tr><tr><td>view</td><td>ju:]</td><td>v.看待&amp;n.看法；风景</td></tr><tr><td>useful</td><td>[ju:sfil] tl visb ni</td><td>adj.有用的；有益的</td></tr><tr><td>information</td><td>[Infe&#x27;mern]</td><td>n.信息</td></tr><tr><td>center</td><td>[sente] uomso</td><td>n中心</td></tr><tr><td>symbol</td><td>[srmbl]</td><td>n.象征</td></tr><tr><td>forexample</td><td></td><td>例如</td></tr><tr><td>in the center of</td><td></td><td>在.的中心</td></tr><tr><td>on the top of efunlaedo.</td><td>216</td><td>在…顶端</td></tr><tr><td>light up</td><td></td><td>点亮；露出喜色</td></tr></table>

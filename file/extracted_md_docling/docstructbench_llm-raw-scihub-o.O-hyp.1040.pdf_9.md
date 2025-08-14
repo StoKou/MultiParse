@@ -1,0 +1,7 @@
+Figure 4\_ Altitudinal   change of the total cell Volume biomass On 1800 m) and Yala Glacier Error bar: standard deviation
+
+<!-- image -->
+
+concentration of the alga occurred at SIOW area S5, and the alga Was completely dominant at SIOW areas meltwater andlor from SnOw that had covered the ice surface before i melted。
+
+The condition of the distribution of the four opportunists may be associated with physical or biological Conditions Antarctic, and one of the species of Raphidonema (Koliella ) was reported as a shade-adapted species (Komarek et al., 1973 ). However, the distribution of Raphidonema on this glacier cannot be explained by the shade-light area with high species species competition. The distribution of Oscillatoriacean 1 may be associated with the distribution of cryoconite holes。 A cryoconite hole is 3 water-filled depression On the insects (e.8. A larger amount of Oscillatoriacean Was observed at the bottom of cryoconite holes relative to the bare-ice Surface (not quantified ), suggesting that the cryoconite hole is 3 suitable habitat for this alga。 The alga On Oscillatoriacean 2 observed at only SI, were uncertain。 Since cyanobacteria typically do not grow a be associated with the amount of mineral particles present, since larger concentration Of mineral particles they

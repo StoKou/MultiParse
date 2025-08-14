@@ -1,0 +1,26 @@
+Of soil CH4 uptake at tWO and the avoid nitrification of added NH4 2一 effects of the associated counter-ions CII); nitrification accumulation with little NO3-N This allowed UIS te soil CH4 uptake。 We als0 Studied the effects dicyandiamide addition alone surface forest soils。 CH4 (e.8,
+
+## Materials and methods
+
+Soil sampling and chemical analysis
+
+After removal 0f the aboveground Plant debris soil altitude 780-810 Chiba University; from typical Japanese cedar forest (Cryptomeria japonica, 40 years old) and its adjacent orchard dominated by apple trees (Malus pumila; November 2002. The tpical forest land lies 200 above the The surface slopes of both sites are within the range 0f 7-129. Three different soil layers; based On the soils attributes, sampled from 0 to 26,26 to 51, and 51 tO 75 depth under the coniferous forest; and from 0 to 9, 9 to 23, and 23 tO 51 cm under the orchard, respectively。 Fresh soils, classified as andisol (FAO soil classification); were sieved (2 tO remove small laboratory stored SOC t0 incubation。 and NO3-N the soils Were extracted with 1 M KCI solution The was Shaken te soil extract WaS measured colorimetrically Via te nitroprusside and hydrazine-reduction  methods, respectively (Kim 1995). Soil water content was measured by The total soil C and N Contents were measured CN analyzer (MT700 Prior slury using with Auto Sampler formation of gaseous oxides after combustion. Fresh soil PH (soillwater; 1:2.5) was measured 9 portable Table 1 Some surface forest soils (0-5 cm depth ) from the farm als0 taken to study the effect dicyandiamide addition alone their main attributes were Ieasured as mentioned earlier dry using
+
+Soil CH4 uptake capacity at two initial CH4 concentrations
+
+5. samples of fresh soil (i triplicate) were added tO 100-ml serum bottles which were sealed with butyl rubber stoppers。 Some wet soil samples from the lower mineral were allowed period of air-drying to standardize their moisture content before the Series Of standard CH4 volumes With concentration 0f 996.1 11 CH4 concentrations the incubation Were approximately 2.4 and 12.6 At regular intervals 0.S-ml headspace were taken and immediately injected into a gas chromatograph (GC) for CH4 measurement\_ Control bottles containing no soil were included to show that the rubber stoppers produced measurable CH4 under any of the experimental conditions。 0-8 layers prior gases depths
+
+solutions of urea-N KNO3-N were sprayed on the soil and distributed throughout the sample by mixing; gentle
+
+Table 1 Main attributes Of soil profiles under coniferous forest and its adjacent orchard, and cumulative methane uptake rates of the of three replicates。 followed by different letters are significantly different at P &lt;0.05
+
+level Soil textures measured  according to feld direct method: L loamy soil, LiC light loamy soil, SL sandy and soil CL and soil sub-Surface soil loamy clay loamy
+
+| Soil depth Soil (Cm)   |   moisture | Soil texture   |   Soil PH |   NH4 |   NO3 |   Total C soil) %) |   Total N %) |   CNN | CH4 uptake rates (Pg C & soil h at initial CH4 levels (ul IICHA) 2.4 12.6   | CH4 uptake rates (Pg C & soil h at initial CH4 levels (ul IICHA) 2.4 12.6   |
+|------------------------|------------|----------------|-----------|-------|-------|--------------------|--------------|-------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| 0-26                   |       38.7 |                |      5.7  |   2.6 |  12.1 |               6.26 |         0.49 |  12.8 |                                                                             | 1229.2(37.3)a                                                               |
+| 26-51                  |       43.9 | LiC            |      6.07 |   1.9 |  10.6 |               3.62 |         0.33 |  11   | 69.1 (5.6)b                                                                 |                                                                             |
+| 51-75                  |       48.2 |                |      6.15 |   0.9 |  85   |               3.11 |         0.31 |  10   | 32.2 (6.1)c                                                                 | 63.1(3.4)c                                                                  |
+| 0-9                    |       37.5 |                |      6.22 |   3.5 |  23.1 |               8.09 |         0.75 |  10.8 | 72.7 (1.2)a                                                                 | 150.7(22.3)6                                                                |
+| 9-23                   |       28.9 | SL             |      6.4  |   0.8 |   4.5 |               4.14 |         0.35 |  11.8 |                                                                             | 187.8(4.0)a                                                                 |
+| 23-51                  |       47.5 | CL             |      6.47 |   2.6 |  38.4 |               3.15 |         0.29 |  10.9 | 24.2 (3.0)b                                                                 | 44.1(14.2)c                                                                 |
